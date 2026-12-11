@@ -15,6 +15,7 @@
 [![React](https://img.shields.io/badge/React-19-20232A?logo=react&logoColor=61DAFB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Worldline](https://img.shields.io/badge/Worldline-1.048596-111827)](https://github.com/mohoamerakram-tech)
 
 [Storefront](#storefront) · [Admin workspace](#admin-workspace) · [Architecture](#architecture) · [Security](#security-trajectory) · [Contributing](CONTRIBUTING.md)
 
@@ -24,6 +25,8 @@
 > **Pre-release software.** The catalogue and administrator tools are functional, but orders and card payments are not yet connected to production services. Do not accept real orders until the launch requirements in the [security roadmap](docs/security-roadmap.md) are complete.
 
 ## Product overview
+
+> *One unified catalogue across storefront and owner routes — keeping inventory and campaigns locked to a single consistent worldline (`1.048596`).*
 
 `nail.exe` combines a character-driven storefront with a private management workspace for a single shop owner. Products, stock levels, publishing state, and homepage campaigns share one catalogue, so an administrator can update the customer experience without editing source code.
 
@@ -213,3 +216,7 @@ These are tracked as product and security milestones and must not be represented
 ## License and use
 
 This repository is private and currently intended for project collaborators and authorized organization members. Product photography, brand artwork, and character assets are not automatically licensed for reuse outside this project.
+
+---
+
+*Divergence Meter: `1.048596` · El Psy Kongroo.*
